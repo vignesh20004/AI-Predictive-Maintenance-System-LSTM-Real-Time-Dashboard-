@@ -18,7 +18,6 @@ It includes:
 - 📊 Interactive graphs (RUL + Sensors)
 - 🚨 Anomaly detection overlay
 - 🎯 Sensor selection dropdown
-- 🌙 Dark theme dashboard
 
 ---
 
@@ -31,8 +30,6 @@ predictive-maintenance/
 ├── scaler.pkl
 ├── requirements.txt
 └── README.md
-
-
 ---
 
 ## 📥 Dataset
@@ -46,38 +43,40 @@ https://www.kaggle.com/datasets/fareselgohary003/nasa-cmapss-turbofan-engine-rul
 
 ## ⚙️ Installation
 
-```bash
 git clone https://github.com/your-username/ai-predictive-maintenance-lstm-dashboard.git
 cd ai-predictive-maintenance-lstm-dashboard
 
 pip install -r requirements.txt
 
-🧪 Train Model
+## 🧪 Train Model
 python train.py
 
-▶️ Run Dashboard
+## ▶️ Run Dashboard
 streamlit run app.py
 
-📊 Tech Stack
+## 📊 Tech Stack
 Python
 TensorFlow / Keras
 Scikit-learn
-Pandas, NumPy
+Pandas, 
+NumPy
 Streamlit
 Plotly
 
-🏆 Results
+## 🏆 Results
 - Accurate RUL prediction using LSTM
 - Real-time monitoring dashboard
 - Intelligent anomaly detection
 
-📌 Future Improvements
+## 📌 Future Improvements
 - 📡 IoT sensor integration (MQTT/Kafka)
 - ☁️ Cloud deployment (AWS / Render)
 - 🔔 Email/SMS alert system
 - 🔐 User authentication system
 
+---
 
-👨‍💻 Author
+## 👨‍💻 Author
+Vighnesh M
 
-- Vighnesh M
+---
